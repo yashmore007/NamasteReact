@@ -53,6 +53,7 @@ const Body = () => {
       <div className="filter flex items-center justify-center">
         <div className="search flex items-center my-4">
           <input
+            data-testid="searchInput"
             type="text"
             className="search-box border border-solid border-black rounded-md p-0.5"
             value={searchText}

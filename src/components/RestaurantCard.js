@@ -2,10 +2,15 @@ import { CDN_URL } from "../utils/constants";
 
 const RestaurantCard = (props) => {
   const { resData } = props;
+
+  console.log("resData", resData);
   const { cloudinaryImageId, name, cuisines, avgRating } = resData.info;
   const { deliveryTime } = resData.info.sla;
   return (
-    <div className="w-52 m-4 p-2 bg-slate-100 h-96 rounded-lg hover:bg-slate-300">
+    <div
+      data-testid="resCard"
+      className="w-52 m-4 p-2 bg-slate-100 h-96 rounded-lg hover:bg-slate-300"
+    >
       <img
         className="w-54 h-52 rounded-lg"
         alt="pizza-pic"
